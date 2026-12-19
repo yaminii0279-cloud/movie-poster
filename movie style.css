@@ -1,0 +1,40 @@
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+header {
+    text-align: center;
+    padding: 20px;
+}
+header h1 {
+    color: red;
+    font-size: 40px;
+}
+.hero-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 30px;
+}
+.poster-card {
+    flex: 0 0 200px;
+    text-align: center;
+}
+.poster {
+    width: 200px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.poster-card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+}
